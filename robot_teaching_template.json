@@ -1,0 +1,76 @@
+{
+  "name": "티칭 1 - 예시",
+  "description": "픽업 → 이동 → 플레이스 동작 예시",
+  "totalDuration": 10.0,
+  "steps": [
+    {
+      "stepNumber": 1,
+      "name": "픽업 위치로 이동",
+      "time": 0.0,
+      "duration": 3.0,
+      "action": {
+        "type": "move_joint",
+        "joints": [0.0, -45.0, 90.0, -45.0, 0.0, 0.0],
+        "velocity": 0.5,
+        "acceleration": 1.0
+      }
+    },
+    {
+      "stepNumber": 2,
+      "name": "그리퍼 열기",
+      "time": 3.0,
+      "duration": 0.5,
+      "action": {
+        "type": "set_gripper",
+        "gripperPosition": 80,
+        "gripperForce": 50
+      }
+    },
+    {
+      "stepNumber": 3,
+      "name": "픽업 하강",
+      "time": 3.5,
+      "duration": 2.0,
+      "action": {
+        "type": "move_joint",
+        "joints": [0.0, -60.0, 100.0, -40.0, 0.0, 0.0],
+        "velocity": 0.3,
+        "acceleration": 0.5
+      }
+    },
+    {
+      "stepNumber": 4,
+      "name": "그리퍼 닫기 (잡기)",
+      "time": 5.5,
+      "duration": 0.8,
+      "action": {
+        "type": "set_gripper",
+        "gripperPosition": 0,
+        "gripperForce": 80
+      }
+    },
+    {
+      "stepNumber": 5,
+      "name": "플레이스 위치로 이동",
+      "time": 6.5,
+      "duration": 3.0,
+      "action": {
+        "type": "move_joint",
+        "joints": [90.0, -45.0, 90.0, -45.0, 0.0, 0.0],
+        "velocity": 0.5,
+        "acceleration": 1.0
+      }
+    },
+    {
+      "stepNumber": 6,
+      "name": "그리퍼 열기 (내려놓기)",
+      "time": 9.5,
+      "duration": 0.5,
+      "action": {
+        "type": "set_gripper",
+        "gripperPosition": 80,
+        "gripperForce": 50
+      }
+    }
+  ]
+}
