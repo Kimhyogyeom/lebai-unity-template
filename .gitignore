@@ -73,3 +73,6 @@ crashlytics-build.properties
 
 # 로그
 LebaiRobotLog.txt
+
+# Claude Code 메모리
+.claude/
